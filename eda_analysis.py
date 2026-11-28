@@ -15,7 +15,7 @@ print("All libraries imported successfully!")
 
 # STEP 2: Load Dataset
 
-df = pd.read_csv("Titanic-Dataset.csv")
+df = pd.read_csv("./src/Titanic-Dataset.csv")
 
 print("\nFirst 5 Rows:")
 print(df.head())
